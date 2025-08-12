@@ -169,7 +169,7 @@ img {
   color: var(--white);
   background: var(--green-500);
   border: none;
-  border-radius: 1rem;
+  border-radius: .5rem;
   cursor: pointer;
   transition: var(--transition);
   outline: 0 solid var(--green-700);
